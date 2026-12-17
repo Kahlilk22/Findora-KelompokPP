@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk - Findora</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:opsz,wght@9..144,700&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:opsz,wght@9..144,700&display=swap"></noscript>
+
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-login">
+  <div class="container-fluid p-0">
+    <div class="row g-0 min-vh-100">
+
+      <aside class="col-lg-6 d-none d-lg-block panel-info">
+        <div class="radar" aria-hidden="true"><span class="radar-pin"></span></div>
+
+        <div class="panel-content">
+          <a class="brand d-inline-flex align-items-center gap-2 mb-0 text-white text-decoration-none" href="landingpage.html" aria-label="Findora">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <path d="M20 3C12.3 3 6 9.1 6 16.7 6 26.6 20 37 20 37s14-10.4 14-20.3C34 9.1 27.7 3 20 3z" fill="#F5B82E"/>
+              <circle cx="19" cy="16" r="6" fill="none" stroke="#0E2F36" stroke-width="2.6"/>
+              <path d="M23.5 20.5l5 5" stroke="#0E2F36" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-name">Findora</span>
+          </a>
+
+          <div class="panel-hero">
+            <p class="kicker">Portal barang hilang dan temuan</p>
+            <h1 class="headline">Temukan barangmu, <span class="mark">kembalikan</span> ke pemiliknya.</h1>
+            <p class="lead-text">Lapor kehilangan, unggah barang temuan, dan pantau klaim kamu. Semua ada di Findora.</p>
+          </div>
+
+          <ol class="panel-steps">
+            <li>
+              <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+              <div><b>Lapor</b><span>Catat barang yang hilang, atau unggah barang yang kamu temukan.</span></div>
+            </li>
+            <li>
+              <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+              <div><b>Klaim</b><span>Ajukan klaim pada barang yang cocok dan buktikan kepemilikanmu.</span></div>
+            </li>
+            <li>
+              <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+              <div><b>Ambil kembali</b><span>Setelah terverifikasi, ambil barangmu dari pihak yang menemukan.</span></div>
+            </li>
+          </ol>
+
+        </div>
+      </aside>
+
+      <main class="col-12 col-lg-6 panel-login d-flex flex-column align-items-center">
+        <div class="login-box my-auto w-100">
+          <div class="d-flex align-items-center gap-2 mb-4">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <path d="M20 3C12.3 3 6 9.1 6 16.7 6 26.6 20 37 20 37s14-10.4 14-20.3C34 9.1 27.7 3 20 3z" fill="#F5B82E"/>
+              <circle cx="19" cy="16" r="6" fill="none" stroke="#0E2F36" stroke-width="2.6"/>
+              <path d="M23.5 20.5l5 5" stroke="#0E2F36" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+            <span class="login-logo-text">Findora</span>
+          </div>
+
+          <h2 class="login-title">Selamat datang kembali!</h2>
+          <p class="login-sub">Masuk dengan email atau nomor ponsel kamu.</p>
+
+          <form id="form-login" action="landingpage.html" method="get" novalidate>
+            <div class="mb-3">
+              <label for="akun" class="form-label">Email / Nomor ponsel</label>
+              <input type="text" class="form-control form-control-findora" id="akun" name="akun" placeholder="nama@email.com atau 08123456789" autocomplete="username" aria-describedby="err-akun" required>
+              <div class="error-findora" id="err-akun" role="alert"></div>
+            </div>
+
+            <div class="mb-4">
+              <label for="sandi" class="form-label">Kata sandi</label>
+              <div class="input-group input-group-findora">
+                <input type="password" class="form-control form-control-findora" id="sandi" placeholder="Masukkan kata sandi" autocomplete="current-password" aria-describedby="err-sandi" required>
+                <button type="button" class="btn btn-eye" id="toggle-sandi" aria-label="Tampilkan kata sandi" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="error-findora" id="err-sandi" role="alert"></div>
+            </div>
+
+            <button type="submit" class="btn btn-findora w-100">Masuk</button>
+          </form>
+
+          <div class="divider"><span>atau</span></div>
+
+          <a class="option d-flex align-items-center gap-3" href="landingpage.html#barang">
+            <span class="option-icon option-icon--track" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+            </span>
+            <span class="flex-grow-1">
+              <strong>Lihat barang temuan tanpa akun</strong>
+              <small>Telusuri daftar barang yang sudah ditemukan</small>
+            </span>
+            <i class="arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <footer class="login-foot d-flex justify-content-end align-items-center w-100 mt-4">
+          <span class="copy">&copy; 2026 Findora</span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    var tombol = document.getElementById('toggle-sandi');
+    var input = document.getElementById('sandi');
+    tombol.addEventListener('click', function () {
+      var tampil = input.type === 'password';
+      input.type = tampil ? 'text' : 'password';
+      tombol.setAttribute('aria-pressed', tampil);
+      tombol.setAttribute('aria-label', tampil ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+      tombol.classList.toggle('on', tampil);
+    });
+
+    // Validasi login: wajib email ATAU nomor ponsel Indonesia yang valid
+    var form = document.getElementById('form-login');
+    var akun = document.getElementById('akun');
+    var errAkun = document.getElementById('err-akun');
+    var errSandi = document.getElementById('err-sandi');
+
+    var polaEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    // 08xx..., +628xx..., atau 628xx... (9-13 digit setelah awalan 08)
+    var polaPonsel = /^(\+62|62|0)8[1-9][0-9]{7,11}$/;
+
+    function validAkun(nilai) {
+      var v = nilai.trim();
+      if (polaEmail.test(v)) return true;
+      return polaPonsel.test(v.replace(/[\s-]/g, ''));
+    }
+
+    function tandai(el, pesanEl, pesan) {
+      var group = el.closest('.input-group');
+      el.classList.toggle('is-invalid', !!pesan);
+      if (group) group.classList.toggle('has-error', !!pesan);
+      pesanEl.textContent = pesan || '';
+      pesanEl.style.display = pesan ? 'block' : 'none';
+      el.setAttribute('aria-invalid', pesan ? 'true' : 'false');
+    }
+
+    function cekAkun() {
+      var v = akun.value.trim();
+      var pesan = '';
+      if (!v) pesan = 'Email atau nomor ponsel wajib diisi.';
+      else if (!validAkun(v)) pesan = 'Masukkan email yang valid (nama@email.com) atau nomor ponsel (contoh: 08123456789).';
+      tandai(akun, errAkun, pesan);
+      return !pesan;
+    }
+
+    function cekSandi() {
+      var pesan = '';
+      if (!input.value) pesan = 'Kata sandi wajib diisi.';
+      else if (input.value.length < 8) pesan = 'Kata sandi minimal 8 karakter.';
+      tandai(input, errSandi, pesan);
+      return !pesan;
+    }
+
+    akun.addEventListener('input', function () { if (akun.classList.contains('is-invalid')) cekAkun(); });
+    input.addEventListener('input', function () { if (input.classList.contains('is-invalid')) cekSandi(); });
+
+    form.addEventListener('submit', function (e) {
+      var okAkun = cekAkun();
+      var okSandi = cekSandi();
+      if (!okAkun || !okSandi) {
+        e.preventDefault();
+        (okAkun ? input : akun).focus();
+      }
+    });
+  </script>
+</body>
+</html>
